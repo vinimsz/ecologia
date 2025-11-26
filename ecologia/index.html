@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecologia - O Estudo da Vida</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-green-700 flex items-center gap-2" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                <i class="fas fa-leaf"></i> Ecologia - Grupo 1
+            </a>
+            <div class="hidden md:flex space-x-6 text-sm font-semibold text-gray-600">
+                <a href="#niveis" class="hover:text-green-600 transition nav-link">Níveis</a>
+                <a href="#relacoes" class="hover:text-green-600 transition nav-link">Relações</a>
+                <a href="#energia" class="hover:text-green-600 transition nav-link">Energia</a>
+                <a href="#biomas" class="hover:text-green-600 transition nav-link">Biomas</a>
+                <a href="#sustentabilidade" class="hover:text-green-600 transition nav-link">Sustentabilidade</a>
+            </div>
+            <button class="md:hidden text-gray-600 text-xl" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-6 py-4 shadow-lg absolute w-full">
+            <a href="#niveis" class="block py-2 text-gray-600 hover:text-green-600 nav-link">Níveis</a>
+            <a href="#relacoes" class="block py-2 text-gray-600 hover:text-green-600 nav-link">Relações</a>
+            <a href="#energia" class="block py-2 text-gray-600 hover:text-green-600 nav-link">Energia</a>
+            <a href="#biomas" class="block py-2 text-gray-600 hover:text-green-600 nav-link">Biomas</a>
+        </div>
+    </nav>
+
+    <header class="hero-bg h-screen flex items-center justify-center text-white relative">
+        <div class="leaf" style="left: 10%; animation-delay: 0s;"></div>
+        <div class="leaf" style="left: 30%; animation-delay: 5s;"></div>
+        <div class="leaf" style="left: 70%; animation-delay: 2s;"></div>
+        <div class="leaf" style="left: 90%; animation-delay: 7s;"></div>
+
+        <div class="text-center z-10 px-4 reveal active">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4 drop-shadow-lg">O que é Ecologia?</h1>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto mb-8 font-light">
+                O estudo das relações dos seres vivos entre si e com o ambiente em que vivem.
+            </p>
+            <a href="#niveis" class="nav-link bg-white text-green-700 px-8 py-3 rounded-full font-bold hover:bg-green-100 transition shadow-lg transform hover:scale-105 inline-block group">
+                Começar a Explorar <i class="fas fa-arrow-down ml-2 group-hover:translate-y-1 transition-transform"></i>
+            </a>
+        </div>
+    </header>
+
+    <section id="niveis" class="py-20 container mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12 reveal">Níveis de Organização Ecológica</h2>
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-6 reveal">
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-green-400 hover:bg-green-50 transition transform hover:-translate-y-2 group cursor-pointer text-center">
+                <div class="text-4xl text-green-500 mb-4 group-hover:scale-110 transition"><i class="fas fa-paw"></i></div>
+                <h3 class="font-bold text-lg mb-2">1. Organismo</h3>
+                <p class="text-sm text-gray-600">Um indivíduo isolado (ex: um leão).</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-green-500 hover:bg-green-50 transition transform hover:-translate-y-2 group cursor-pointer text-center">
+                <div class="text-4xl text-green-600 mb-4 group-hover:scale-110 transition"><i class="fas fa-users"></i></div>
+                <h3 class="font-bold text-lg mb-2">2. População</h3>
+                <p class="text-sm text-gray-600">Indivíduos da mesma espécie juntos.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-green-600 hover:bg-green-50 transition transform hover:-translate-y-2 group cursor-pointer text-center">
+                <div class="text-4xl text-green-700 mb-4 group-hover:scale-110 transition"><i class="fas fa-tree"></i></div>
+                <h3 class="font-bold text-lg mb-2">3. Comunidade</h3>
+                <p class="text-sm text-gray-600">Várias populações convivendo (Biocenose).</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-green-700 hover:bg-green-50 transition transform hover:-translate-y-2 group cursor-pointer text-center">
+                <div class="text-4xl text-green-800 mb-4 group-hover:scale-110 transition"><i class="fas fa-mountain-sun"></i></div>
+                <h3 class="font-bold text-lg mb-2">4. Ecossistema</h3>
+                <p class="text-sm text-gray-600">Comunidade + Fatores Abióticos.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-green-800 hover:bg-green-50 transition transform hover:-translate-y-2 group cursor-pointer text-center">
+                <div class="text-4xl text-green-900 mb-4 group-hover:scale-110 transition"><i class="fas fa-globe-americas"></i></div>
+                <h3 class="font-bold text-lg mb-2">5. Biosfera</h3>
+                <p class="text-sm text-gray-600">Conjunto de todos os ecossistemas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-green-50">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center reveal">
+            <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition duration-300">
+                <h3 class="text-2xl font-bold text-green-700 mb-4 flex items-center"><i class="fas fa-frog mr-3"></i> Fatores Bióticos</h3>
+                <p class="text-gray-700 mb-4">São os seres vivos e suas interações.</p>
+                <ul class="space-y-2">
+                    <li class="flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2"></span> Plantas</li>
+                    <li class="flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2"></span> Animais</li>
+                    <li class="flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2"></span> Fungos e Bactérias</li>
+                </ul>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition duration-300">
+                <h3 class="text-2xl font-bold text-blue-600 mb-4 flex items-center"><i class="fas fa-sun mr-3"></i> Fatores Abióticos</h3>
+                <p class="text-gray-700 mb-4">São os elementos não vivos físico-químicos.</p>
+                <ul class="space-y-2">
+                    <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> Luz Solar e Temperatura</li>
+                    <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> Água e Umidade</li>
+                    <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> Solo, pH e Salinidade</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="relacoes" class="py-20 container mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12 reveal">Relações Ecológicas</h2>
+        
+        <div class="grid md:grid-cols-2 gap-8 reveal">
+            <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-xl transition">
+                <div class="bg-teal-600 text-white p-4">
+                    <h3 class="text-xl font-bold text-center">Intraespecíficas</h3>
+                    <p class="text-center text-sm opacity-90">Mesma espécie</p>
+                </div>
+                <div class="p-6 bg-white space-y-4">
+                    <div class="flex items-start">
+                        <i class="fas fa-bolt text-red-500 mt-1 mr-3"></i>
+                        <div>
+                            <span class="font-bold">Competição:</span> Disputa por recursos (alimento, território).
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-handshake text-green-500 mt-1 mr-3"></i>
+                        <div>
+                            <span class="font-bold">Cooperação:</span> Ajuda mútua não obrigatória.
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-project-diagram text-blue-500 mt-1 mr-3"></i>
+                        <div>
+                            <span class="font-bold">Sociedade:</span> Divisão de trabalho (ex: abelhas).
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fas fa-link text-purple-500 mt-1 mr-3"></i>
+                        <div>
+                            <span class="font-bold">Colônia:</span> Unidos fisicamente (ex: corais).
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-xl transition">
+                <div class="bg-indigo-600 text-white p-4">
+                    <h3 class="text-xl font-bold text-center">Interespecíficas</h3>
+                    <p class="text-center text-sm opacity-90">Espécies diferentes</p>
+                </div>
+                <div class="p-6 bg-white space-y-4">
+                    <div class="flex items-start">
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded mr-2 self-start">+/+</span>
+                        <div>
+                            <span class="font-bold">Mutualismo:</span> Ambos ganham, obrigatório (Líquens).
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded mr-2 self-start">+/0</span>
+                        <div>
+                            <span class="font-bold">Comensalismo:</span> Um ganha, outro neutro (Peixes-piloto).
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="bg-red-100 text-red-800 text-xs px-2 py-1 rounded mr-2 self-start">+ /-</span>
+                        <div>
+                            <span class="font-bold">Parasitismo:</span> Um vive às custas do outro (Carrapato).
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="bg-red-100 text-red-800 text-xs px-2 py-1 rounded mr-2 self-start">+ /-</span>
+                        <div>
+                            <span class="font-bold">Predação:</span> Animal mata outro para comer.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="energia" class="py-16 bg-gray-900 text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-10 reveal">Fluxo de Energia & Cadeias</h2>
+            
+            <div class="flex flex-col md:flex-row gap-12 items-center reveal">
+                <div class="w-full md:w-1/2 flex flex-col items-center">
+                    <h3 class="mb-4 text-gray-300">Pirâmide de Energia (Tamanho representa quantidade)</h3>
+                    
+                    <div class="w-32 bg-red-500 text-center py-2 mb-1 pyramid-level rounded-t-lg font-bold text-xs shadow-lg relative group">
+                        Cons. 3º
+                        <span class="absolute left-full ml-2 w-32 bg-white text-black text-xs p-1 rounded opacity-0 group-hover:opacity-100 transition">Topo da cadeia</span>
+                    </div>
+                    <div class="w-48 bg-orange-500 text-center py-3 mb-1 pyramid-level font-bold text-sm shadow-lg relative group">
+                        Cons. Secundários
+                        <span class="absolute left-full ml-2 w-32 bg-white text-black text-xs p-1 rounded opacity-0 group-hover:opacity-100 transition">Carnívoros</span>
+                    </div>
+                    <div class="w-64 bg-yellow-500 text-center py-4 mb-1 pyramid-level font-bold text-base shadow-lg relative group">
+                        Cons. Primários
+                        <span class="absolute left-full ml-2 w-32 bg-white text-black text-xs p-1 rounded opacity-0 group-hover:opacity-100 transition">Herbívoros</span>
+                    </div>
+                    <div class="w-80 bg-green-600 text-center py-6 pyramid-level rounded-b-sm font-bold text-lg shadow-lg relative group">
+                        Produtores
+                        <span class="absolute left-full ml-2 w-32 bg-white text-black text-xs p-1 rounded opacity-0 group-hover:opacity-100 transition">Plantas e Algas</span>
+                    </div>
+                    <div class="mt-4 text-center text-sm text-gray-400">
+                        <i class="fas fa-recycle text-green-400"></i> Decompositores atuam em todos os níveis.
+                    </div>
+                </div>
+
+                <div class="w-full md:w-1/2 space-y-6">
+                    <div class="bg-gray-800 p-6 rounded-lg border-l-4 border-yellow-400 hover:bg-gray-750 transition">
+                        <h4 class="text-xl font-bold text-yellow-400 mb-2"><i class="fas fa-bolt"></i> A Regra dos 10%</h4>
+                        <p>A energia entra pela fotossíntese, mas a cada nível trófico, apenas cerca de <strong>10%</strong> da energia é transferida para o próximo. O restante é perdido como calor e metabolismo.</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg border-l-4 border-blue-400 hover:bg-gray-750 transition">
+                        <h4 class="text-xl font-bold text-blue-400 mb-2"><i class="fas fa-network-wired"></i> Teia Alimentar</h4>
+                        <p>Diferente da cadeia (linear), a teia representa as interações reais da natureza, onde várias cadeias se conectam.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-12 reveal">Ciclos da Natureza</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16 reveal">
+            <div class="text-center p-6 rounded-lg bg-blue-50 hover:bg-blue-100 transition duration-300">
+                <i class="fas fa-tint text-5xl text-blue-500 mb-4 animate-bounce"></i>
+                <h3 class="text-xl font-bold mb-2">Ciclo da Água</h3>
+                <p class="text-sm">Evaporação → Condensação → Precipitação → Infiltração.</p>
+            </div>
+            <div class="text-center p-6 rounded-lg bg-gray-100 hover:bg-gray-200 transition duration-300">
+                <i class="fas fa-cloud text-5xl text-gray-600 mb-4 animate-bounce"></i>
+                <h3 class="text-xl font-bold mb-2">Ciclo do Carbono</h3>
+                <p class="text-sm">Fotossíntese remove CO₂. Respiração e combustão devolvem.</p>
+            </div>
+            <div class="text-center p-6 rounded-lg bg-purple-50 hover:bg-purple-100 transition duration-300">
+                <i class="fas fa-seedling text-5xl text-purple-500 mb-4 animate-bounce"></i>
+                <h3 class="text-xl font-bold mb-2">Ciclo do Nitrogênio</h3>
+                <p class="text-sm">Fixação (bactérias) → Nitrificação → Assimilação → Desnitrificação.</p>
+            </div>
+        </div>
+
+        <div class="bg-gradient-to-r from-green-50 to-green-100 rounded-2xl p-8 reveal">
+            <h3 class="text-2xl font-bold text-green-800 mb-4 text-center">Sucessão Ecológica</h3>
+            <div class="flex flex-col md:flex-row justify-between items-center text-center gap-4">
+                <div class="flex-1">
+                    <div class="w-16 h-16 bg-gray-400 rounded-full mx-auto mb-2 flex items-center justify-center text-white font-bold">1</div>
+                    <h4 class="font-bold">Primária</h4>
+                    <p class="text-xs">Rocha nua (líquens)</p>
+                </div>
+                <div class="hidden md:block text-2xl text-gray-400">→</div>
+                <div class="flex-1">
+                    <div class="w-16 h-16 bg-yellow-600 rounded-full mx-auto mb-2 flex items-center justify-center text-white font-bold">2</div>
+                    <h4 class="font-bold">Intermediária</h4>
+                    <p class="text-xs">Arbustos e ervas</p>
+                </div>
+                <div class="hidden md:block text-2xl text-gray-400">→</div>
+                <div class="flex-1">
+                    <div class="w-16 h-16 bg-green-600 rounded-full mx-auto mb-2 flex items-center justify-center text-white font-bold">3</div>
+                    <h4 class="font-bold">Clímax</h4>
+                    <p class="text-xs">Floresta estável</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="biomas" class="py-16 bg-stone-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-stone-800 mb-12 reveal">Biomas Brasileiros</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+                <div class="biome-card biome-bg bg-amazonia p-6 rounded-xl min-h-[200px] flex flex-col justify-between">
+                    <h3 class="text-2xl font-bold">Amazônia</h3>
+                    <p class="text-sm opacity-90 mt-2">Maior biodiversidade do mundo. Clima quente e úmido.</p>
+                </div>
+                
+                <div class="biome-card biome-bg bg-caatinga p-6 rounded-xl min-h-[200px] flex flex-col justify-between">
+                    <h3 class="text-2xl font-bold">Caatinga</h3>
+                    <p class="text-sm opacity-90 mt-2">Exclusivo do Brasil. Semiárido, plantas resistentes (cactos).</p>
+                </div>
+                
+                <div class="biome-card biome-bg bg-cerrado p-6 rounded-xl min-h-[200px] flex flex-col justify-between">
+                    <h3 class="text-2xl font-bold">Cerrado</h3>
+                    <p class="text-sm opacity-90 mt-2">Savana tropical. Árvores de troncos tortos. Ameaçado por queimadas.</p>
+                </div>
+                
+                <div class="biome-card biome-bg bg-pantanal p-6 rounded-xl min-h-[200px] flex flex-col justify-between">
+                    <h3 class="text-2xl font-bold">Pantanal</h3>
+                    <p class="text-sm opacity-90 mt-2">Maior planície alagável. Fauna riquíssima e visível.</p>
+                </div>
+                
+                <div class="biome-card biome-bg bg-mata-atlantica p-6 rounded-xl min-h-[200px] flex flex-col justify-between">
+                    <h3 class="text-2xl font-bold">Mata Atlântica</h3>
+                    <p class="text-sm opacity-90 mt-2">Costeira e úmida. Muito devastada, restam poucos fragmentos.</p>
+                </div>
+                
+                <div class="biome-card biome-bg bg-pampa p-6 rounded-xl min-h-[200px] flex flex-col justify-between">
+                    <h3 class="text-2xl font-bold">Pampa</h3>
+                    <p class="text-sm opacity-90 mt-2">Campos do sul. Clima subtropical com invernos frios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sustentabilidade" class="py-20 container mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-12 reveal">
+            <div class="bg-red-50 p-8 rounded-2xl border-l-8 border-red-500">
+                <h3 class="text-2xl font-bold text-red-700 mb-6 flex items-center"><i class="fas fa-exclamation-triangle mr-3"></i> Impactos Ambientais</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-white text-red-600 rounded-full text-sm font-semibold shadow-sm">Desmatamento</span>
+                    <span class="px-3 py-1 bg-white text-red-600 rounded-full text-sm font-semibold shadow-sm">Poluição</span>
+                    <span class="px-3 py-1 bg-white text-red-600 rounded-full text-sm font-semibold shadow-sm">Efeito Estufa</span>
+                    <span class="px-3 py-1 bg-white text-red-600 rounded-full text-sm font-semibold shadow-sm">Extinção</span>
+                    <span class="px-3 py-1 bg-white text-red-600 rounded-full text-sm font-semibold shadow-sm">Aquecimento Global</span>
+                    <span class="px-3 py-1 bg-white text-red-600 rounded-full text-sm font-semibold shadow-sm">Lixo nos Oceanos</span>
+                </div>
+            </div>
+
+            <div class="bg-green-50 p-8 rounded-2xl border-l-8 border-green-500">
+                <h3 class="text-2xl font-bold text-green-700 mb-6 flex items-center"><i class="fas fa-hand-holding-heart mr-3"></i> Desenvolvimento Sustentável</h3>
+                <p class="mb-4 text-gray-700 italic">"Usar recursos sem comprometer as gerações futuras."</p>
+                <div class="space-y-3">
+                    <div class="flex items-center text-green-800 hover:translate-x-2 transition cursor-default">
+                        <i class="fas fa-solar-panel w-8"></i> Energia Renovável (Solar/Eólica)
+                    </div>
+                    <div class="flex items-center text-green-800 hover:translate-x-2 transition cursor-default">
+                        <i class="fas fa-recycle w-8"></i> Reciclagem e Consumo Consciente
+                    </div>
+                    <div class="flex items-center text-green-800 hover:translate-x-2 transition cursor-default">
+                        <i class="fas fa-tree w-8"></i> Reflorestamento e Agroecologia
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-gray-400 py-8 text-center">
+       <!-- <p class="mb-2">&copy; Grupo 1.</p>-->
+        <p class="mb-2">Trabalho de Biologia - Grupo 1.</p>
+        <p class="text-xs">Feito com HTML, Tailwind CSS e JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

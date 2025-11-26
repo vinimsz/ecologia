@@ -1,0 +1,82 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; 
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* --- ANIMAÇÃO DO FUNDO (HERO) --- */
+.hero-bg {
+    background: linear-gradient(135deg, #134e5e 0%, #71b280 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.leaf {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.2); 
+    border-radius: 0 50% 0 50%; 
+    animation: float 15s infinite linear;
+    z-index: 1; 
+}
+
+@keyframes float {
+    0% { transform: translateY(110vh) rotate(0deg); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+}
+
+/* --- SCROLL REVEAL --- */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- ELEMENTOS GRÁFICOS --- */
+.pyramid-level {
+    clip-path: polygon(5% 0%, 95% 0%, 100% 100%, 0% 100%);
+    transition: transform 0.3s ease;
+}
+.pyramid-level:hover {
+    transform: scale(1.02);
+    filter: brightness(1.1);
+}
+
+.biome-card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.biome-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* --- IMAGENS DOS BIOMAS --- */
+.biome-bg {
+    background-color: rgba(0, 0, 0, 0.6);
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.bg-amazonia { background-image: url('img/amazonia.webp'); }
+.bg-caatinga { background-image: url('img/caatinga.jpg'); }
+.bg-cerrado { background-image: url('img/cerrado.jpg'); }
+.bg-pantanal { background-image: url('img/pantanal.webp'); }
+.bg-mata-atlantica { background-image: url('img/mata.png'); }
+.bg-pampa { background-image: url('img/pampa.jpg'); }
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #71b280; border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: #134e5e; }
